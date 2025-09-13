@@ -1,0 +1,53 @@
+{
+  "cities": {
+    "Warszawa": {
+      "cityName": "Warszawa",
+      "latitude": 52.23,
+      "longitude": 21.01,
+      "timezone": "GMT+2"
+    },
+    "Kraków": {
+      "cityName": "Kraków",
+      "latitude": 50.06,
+      "longitude": 19.94,
+      "timezone": "GMT+2"
+    },
+    "Gdańsk": {
+      "cityName": "Gdańsk",
+      "latitude": 54.35,
+      "longitude": 18.65,
+      "timezone": "GMT+2"
+    },
+    "Wrocław": {
+      "cityName": "Wrocław",
+      "latitude": 51.11,
+      "longitude": 17.03,
+      "timezone": "GMT+2"
+    },
+    "Poznań": {
+      "cityName": "Poznań",
+      "latitude": 52.41,
+      "longitude": 16.93,
+      "timezone": "GMT+2"
+    },
+    "Białystok": {
+      "cityName": "Białystok",
+      "latitude": 53.08,
+      "longitude": 23.09,
+      "timezone": "GMT+2"
+    },
+    "Szczecin": {
+      "cityName": "Szczecin",
+      "latitude": 53.25,
+      "longitude": 14.35,
+      "timezone": "GMT+2"
+    },
+    "Olsztyn": {
+      "cityName": "Olsztyn",
+      "latitude": 53.47,
+      "longitude": 20.29,
+      "timezone": "GMT+2"
+    }
+  },
+  "currentCity": "Warszawa"
+}
